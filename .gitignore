@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+env/
+PRACTICE/
+outputs/
+temp_audio/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Media / Uploads
+uploads/
+media/
+*.mp4
+*.mp3
+*.wav
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Large Models
+*.pt
+*.bin
+*.onnx

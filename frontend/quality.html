@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0a0026, #1d004d, #35006d, #5c008a);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .subtext {
+      font-size: 1.1rem;
+      color: #d0cde1;
+      margin-bottom: 3rem;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    .feature {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2rem 1rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .icon {
+      font-size: 2rem;
+      color: #c3a9ff;
+      background: rgba(195, 169, 255, 0.1);
+      padding: 1rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .feature h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature p {
+      font-size: 1rem;
+      color: #d0cde1;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .subtext {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Unmatched Quality and Speed</h1>
+    <p class="subtext">
+      Dubify combines cutting-edge AI with user-friendly design to deliver unparalleled results. 
+      Say goodbye to manual, time-consuming dubbing processes.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="icon"><i class="fas fa-bolt"></i></div>
+        <h3>Blazing Fast</h3>
+        <p>Get your dubbed content in minutes, not hours or days.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Highly Accurate</h3>
+        <p>AI-powered transcription and translation for precise results.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon"><i class="fas fa-user-group"></i></div>
+        <h3>Natural Voices</h3>
+        <p>Lifelike text-to-speech ensures engaging, human-like delivery.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

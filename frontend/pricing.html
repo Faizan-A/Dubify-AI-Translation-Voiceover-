@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #1b0f3a;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .container h1 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .container p {
+      font-size: 1rem;
+      color: #d0cde1;
+      margin-bottom: 50px;
+    }
+
+    .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .plan {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 30px 25px;
+      flex: 1 1 300px;
+      max-width: 420px;
+      text-align: left;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .plan:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.4);
+    }
+
+    .plan h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+
+    .plan p {
+      color: #d0cde1;
+      margin-bottom: 20px;
+    }
+
+    .plan ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 25px 0;
+    }
+
+    .plan ul li {
+      margin-bottom: 12px;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .plan ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #a78bfa;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-free {
+      background: transparent;
+      border: 1px solid #6d28d9;
+      color: #fff;
+    }
+
+    .btn-free:hover {
+      background: #6d28d9;
+    }
+
+    .btn-pro {
+      background: #a78bfa;
+      color: #1b0f3a;
+    }
+
+    .btn-pro:hover {
+      background: #c4b5fd;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container h1 {
+        font-size: 1.7rem;
+      }
+      .plan {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Flexible Pricing for Every Creator</h1>
+    <p>Start with our free tier for short clips, or choose a Pro plan for extended content and advanced features. Find the perfect plan to fit your needs.</p>
+
+    <div class="pricing">
+      <!-- Free Trial -->
+      <div class="plan">
+        <h2>Free Trial</h2>
+        <p>Ideal for quick tests and short-form content.</p>
+        <ul>
+          <li>Up to 5 minutes of dubbing per month</li>
+          <li>Basic language support</li>
+          <li>Standard voice quality</li>
+        </ul>
+        <a href="#" class="btn btn-free">Try Free</a>
+      </div>
+
+      <!-- Pro Plans -->
+      <div class="plan">
+        <h2>Pro Plans</h2>
+        <p>Designed for professionals and high-volume creators.</p>
+        <ul>
+          <li>Extended dubbing minutes</li>
+          <li>Premium language options</li>
+          <li>Advanced voice customisation</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#" class="btn btn-pro">View Pro Plans</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Example JS: button click actions
+    document.querySelector('.btn-free').addEventListener('click', () => {
+      alert("Free Trial Activated!");
+    });
+
+    document.querySelector('.btn-pro').addEventListener('click', () => {
+      alert("Redirecting to Pro Plans...");
+    });
+  </script>
+</body>
+</html>

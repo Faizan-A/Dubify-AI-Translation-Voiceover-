@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Video Dubbing Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI Video Dubbing Tool</h1>
+
+  <form id="uploadForm">
+    <label>Choose video file:</label>
+    <input type="file" name="video" accept="video/*"><br><br>
+
+    <label>Or paste video URL:</label>
+    <input type="text" name="video_url" placeholder="https://..."><br><br>
+
+    <label>Select language:</label>
+    <select name="lang">
+      <option value="hi">Hindi</option>
+      <option value="en">English</option>
+      <option value="fr">French</option>
+    </select><br><br>
+
+    <button type="submit">Upload & Dub</button>
+  </form>
+
+  <div id="loading" style="display: none;">
+    <div class="spinner"></div>
+    <p>Processing video... Please wait ⏳</p>
+  </div>
+
+  <div id="result" style="display:none;">
+    <h2>Dubbed Video</h2>
+    <video id="dubbedVideo" width="640" controls>
+      <source id="videoSource" src="" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <br>
+    <a id="downloadLink" href="" download>Download Dubbed Video</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

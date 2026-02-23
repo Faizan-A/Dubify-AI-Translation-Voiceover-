@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0a0026, #1d004d, #35006d, #5c008a);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .subtext {
+      font-size: 1.1rem;
+      color: #d0cde1;
+      margin-bottom: 3rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .step {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: left;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .step:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .step-number {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #a28cff;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+      border-bottom: 2px solid rgba(162, 140, 255, 0.6);
+      padding-bottom: 0.2rem;
+    }
+
+    .step h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .step p {
+      font-size: 1rem;
+      color: #d0cde1;
+      line-height: 1.5;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .subtext {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>How It Works: Seamless Dubbing in 5 Steps</h1>
+    <p class="subtext">
+      Our advanced pipeline ensures high-quality, human-like dubbing. Experience the magic of AI as your content transforms effortlessly.
+    </p>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-number">01</span>
+        <h3>Upload or Paste Link</h3>
+        <p>Input your YouTube video URL or upload an MP3 file directly.</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">02</span>
+        <h3>Transcribe</h3>
+        <p>Our AI accurately transcribes your audio into text.</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">03</span>
+        <h3>Translate</h3>
+        <p>Context-aware translation ensures precise meaning transfer.</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">04</span>
+        <h3>Dub</h3>
+        <p>Natural-sounding text-to-speech voices create lifelike dubbing.</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">05</span>
+        <h3>Download</h3>
+        <p>Receive your final dubbed audio or video file instantly.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

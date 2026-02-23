@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dubify</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    /* Common Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      scroll-behavior: smooth;
+      background: linear-gradient(135deg, #0a0a23, #1d0f39, #3b1a5b);
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 1rem;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #460c7c;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 5rem 2rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .top-buttons {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      display: flex;
+      gap: 1rem;
+      z-index: 1001;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #a855f7;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+      width: fit-content;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background-color: #9333ea;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .top-buttons {
+        top: 10px;
+        right: 10px;
+        gap: 0.5rem;
+      }
+      .btn {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+      }
+    }
+
+    /* Robot Video Styles */
+    .robot-wrap {
+      position: relative;
+      width: min(500px, 90vw);
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      background: #000;
+    }
+
+    .robot-wrap video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      -webkit-appearance: none;
+      appearance: none;
+      outline: none;
+      border: 0;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .robot-wrap video:focus {
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-buttons">
+    <a href="login.html" class="btn">Login</a>
+    <a href="login.html" class="btn">Sign Up</a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#robot">Home</a></li>
+      <li><a href="#working">Features</a></li>
+      <li><a href="#quality">Quality</a></li>
+      <li><a href="#seamless">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#vision">Vision</a></li>
+      <li><a href="#findoutmore">Find Out More</a></li>
+    </ul>
+  </nav>
+
+  <section id="robot">
+    <div class="container">
+      <div style="display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 2rem; max-width: 1200px; width: 100%;">
+        <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+          <div class="robot-wrap">
+            <video id="robotVideo" autoplay muted loop playsinline preload="auto" tabindex="-1" aria-label="Animated robot">
+              <source src="./videos/0uAPhfXBRuEdLOPnjCPV0.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+        <div style="flex: 1; text-align: left; display: flex; flex-direction: column; justify-content: center; gap: 1rem;">
+          <h1>DUBIFY : Your Voice, Any Language.</h1>
+          <p>Transform your content and reach global audiences with AI-powered dubbing.</p>
+          <a href="upload.html" style="display: inline-block; background-color: #a855f7; color: white; padding: 12px 24px; border-radius: 8px; font-size: 1rem; text-decoration: none; font-weight: bold; width: fit-content;">Start dubbing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="globalpage" style="background: linear-gradient(135deg, #0a0026, #1d004d, #35006d, #5c008a);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem;">
+        <div style="display: flex; flex-direction: column; gap: 1.2rem;">
+          <h1>Unlock Your Global Audience</h1>
+          <p>Dubify revolutionises how you share content. Simply paste a YouTube link or upload an MP3 file, choose your target language, and our intelligent AI handles the rest. Break down language barriers and make your message accessible to everyone, everywhere.</p>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center;">
+          <img src="globalmap.png" alt="Dubify Global Audience" style="max-width: 100%; height: auto; border-radius: 20px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="working" style="background: linear-gradient(135deg, #1e0c66, #411987, #6826b0, #a24fcd);">
+    <div class="container">
+      <h1 style="font-size: 2.3rem; font-weight: 600; margin-bottom: 15px;">Seamless Workflow, Powerful Features</h1>
+      <p style="font-size: 1.05rem; margin-bottom: 35px; color: #dcdcdc; line-height: 1.6;">Dubify is designed for content creators, YouTubers, podcasters, educators, and localization teams. Expand your reach with ease.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
+        <ul style="list-style: none;">
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-video" style="color: #7ed957; margin-right: 12px;"></i><strong>Instant Input:</strong> Paste YouTube links or upload MP3s.</li>
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-globe" style="color: #2dc5f4; margin-right: 12px;"></i><strong>Global Reach:</strong> Translate into a multitude of languages.</li>
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-microphone" style="color: #5ce1e6; margin-right: 12px;"></i><strong>Accurate Transcription:</strong> AI-driven speech-to-text.</li>
+        </ul>
+        <ul style="list-style: none;">
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-language" style="color: #ff914d; margin-right: 12px;"></i><strong>Smart Translation:</strong> Context-aware accuracy for natural flow.</li>
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-headphones" style="color: #a29bfe; margin-right: 12px;"></i><strong>Lifelike Dubbing:</strong> Advanced TTS for human-like voices.</li>
+          <li style="margin-bottom: 18px; display: flex; align-items: center;"><i class="fas fa-download" style="color: #ff6f61; margin-right: 12px;"></i><strong>Easy Download:</strong> Get your dubbed audio or video effortlessly.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" style="background: linear-gradient(135deg, #0a0026, #1d004d, #35006d, #5c008a);">
+    <div class="container">
+      <h1>Unmatched Quality and Speed</h1>
+      <p style="font-size: 1.1rem; color: #d0cde1; margin-bottom: 3rem;">Dubify combines cutting-edge AI with user-friendly design to deliver unparalleled results. Say goodbye to manual, time-consuming dubbing processes.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+        <div style="background: rgba(255, 255, 255, 0.05); padding: 2rem 1rem; border-radius: 16px; text-align: center;">
+          <i class="fas fa-bolt" style="font-size: 2rem; color: #c3a9ff; background: rgba(195, 169, 255, 0.1); padding: 1rem; border-radius: 12px; margin-bottom: 1rem;"></i>
+          <h3>Blazing Fast</h3>
+          <p>Get your dubbed content in minutes, not hours or days.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); padding: 2rem 1rem; border-radius: 16px; text-align: center;">
+          <i class="fas fa-bullseye" style="font-size: 2rem; color: #c3a9ff; background: rgba(195, 169, 255, 0.1); padding: 1rem; border-radius: 12px; margin-bottom: 1rem;"></i>
+          <h3>Highly Accurate</h3>
+          <p>AI-powered transcription and translation for precise results.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); padding: 2rem 1rem; border-radius: 16px; text-align: center;">
+          <i class="fas fa-user-group" style="font-size: 2rem; color: #c3a9ff; background: rgba(195, 169, 255, 0.1); padding: 1rem; border-radius: 12px; margin-bottom: 1rem;"></i>
+          <h3>Natural Voices</h3>
+          <p>Lifelike text-to-speech ensures engaging, human-like delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="seamless" style="background: linear-gradient(135deg, #0a0026, #1d004d, #35006d, #5c008a);">
+    <div class="container">
+      <h1>How It Works: Seamless Dubbing in 5 Steps</h1>
+      <p style="font-size: 1.1rem; color: #d0cde1; margin-bottom: 3rem;">Our advanced pipeline ensures high-quality, human-like dubbing. Experience the magic of AI as your content transforms effortlessly.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem;">
+        <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 1.5rem; text-align: left;">
+          <span style="font-size: 1rem; font-weight: bold; color: #a28cff; border-bottom: 2px solid rgba(162, 140, 255, 0.6); padding-bottom: 0.2rem;">01</span>
+          <h3>Upload or Paste Link</h3>
+          <p>Input your YouTube video URL or upload an MP3 file directly.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 1.5rem; text-align: left;">
+          <span style="font-size: 1rem; font-weight: bold; color: #a28cff; border-bottom: 2px solid rgba(162, 140, 255, 0.6); padding-bottom: 0.2rem;">02</span>
+          <h3>Transcribe</h3>
+          <p>Our AI accurately transcribes your audio into text.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 1.5rem; text-align: left;">
+          <span style="font-size: 1rem; font-weight: bold; color: #a28cff; border-bottom: 2px solid rgba(162, 140, 255, 0.6); padding-bottom: 0.2rem;">03</span>
+          <h3>Translate</h3>
+          <p>Context-aware translation ensures precise meaning transfer.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 1.5rem; text-align: left;">
+          <span style="font-size: 1rem; font-weight: bold; color: #a28cff; border-bottom: 2px solid rgba(162, 140, 255, 0.6); padding-bottom: 0.2rem;">04</span>
+          <h3>Dub</h3>
+          <p>Natural-sounding text-to-speech voices create lifelike dubbing.</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 1.5rem; text-align: left;">
+          <span style="font-size: 1rem; font-weight: bold; color: #a28cff; border-bottom: 2px solid rgba(162, 140, 255, 0.6); padding-bottom: 0.2rem;">05</span>
+          <h3>Download</h3>
+          <p>Receive your final dubbed audio or video file instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" style="background-color: #1b0f3a; color: #fff; padding: 60px 20px; text-align: center;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+      <h1 style="font-size: 2rem; margin-bottom: 15px;">Flexible Pricing for Every Creator</h1>
+      <p style="font-size: 1rem; color: #d0cde1; margin-bottom: 50px;">Start with our free tier for short clips, or choose a Pro plan for extended content and advanced features. Find the perfect plan to fit your needs.</p>
+
+      <div class="pricing" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+        <!-- Free Trial -->
+        <div class="plan" style="background: rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 30px 25px; flex: 1 1 300px; max-width: 420px; text-align: left; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+          <h2 style="font-size: 1.5rem; margin-bottom: 15px;">Free Trial</h2>
+          <p style="color: #d0cde1; margin-bottom: 20px;">Ideal for quick tests and short-form content.</p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 25px 0;">
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Up to 5 minutes of dubbing per month</li>
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Basic language support</li>
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Standard voice quality</li>
+          </ul>
+          <a href="#" class="btn btn-free" style="display: inline-block; padding: 12px 22px; border-radius: 8px; border: none; font-size: 1rem; font-weight: bold; cursor: pointer; text-decoration: none; transition: all 0.3s ease; background: transparent; border: 1px solid #6d28d9; color: #fff;">Try Free</a>
+        </div>
+
+        <!-- Pro Plans -->
+        <div class="plan" style="background: rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 30px 25px; flex: 1 1 300px; max-width: 420px; text-align: left; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+          <h2 style="font-size: 1.5rem; margin-bottom: 15px;">Pro Plans</h2>
+          <p style="color: #d0cde1; margin-bottom: 20px;">Designed for professionals and high-volume creators.</p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 25px 0;">
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Extended dubbing minutes</li>
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Premium language options</li>
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Advanced voice customisation</li>
+            <li style="margin-bottom: 12px; padding-left: 20px; position: relative;">Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-pro" style="display: inline-block; padding: 12px 22px; border-radius: 8px; border: none; font-size: 1rem; font-weight: bold; cursor: pointer; text-decoration: none; transition: all 0.3s ease; background: #a78bfa; color: #1b0f3a;">View Pro Plans</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="vision" style="background: linear-gradient(135deg, #4b1f82 0%, #3929a1 100%);">
+    <div class="container">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 4rem;">
+        <div style="flex: 1;">
+          <h1>Our Vision: Breaking Language Barriers</h1>
+          <p>At Dubify, we believe content should be universally accessible. Our mission is to empower creators worldwide to share their voice, transcending linguistic boundaries through innovative AI technology.</p>
+        </div>
+        <div style="flex: 1; display: flex; justify-content: center;">
+          <img src="vision.png" alt="Illustration of people connected by lines" style="max-width: 100%; height: auto; border-radius: 8px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="findoutmore" style="background: linear-gradient(135deg, #6224a8 0%, #4720a1 100%);">
+    <div class="container" style="text-align: center;">
+      <h1>Find Out More</h1>
+      <p style="margin-bottom: 3rem; color: rgba(255,255,255,0.85);">Explore more about Dubify, connect with us, and understand our policies.</p>
+      <div style="background: rgba(20, 10, 60, 0.8); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: left;">
+        <h4>About Us</h4>
+        <a href="#about" style="color: #a9c4ff;">Learn more about our mission and the team behind Dubify.</a>
+      </div>
+      <div style="background: rgba(20, 10, 60, 0.8); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: left;">
+        <h4>Privacy Policy</h4>
+        <a href="#privacy" style="color: #a9c4ff;">Understand how we protect your data and privacy.</a>
+      </div>
+      <div style="background: rgba(20, 10, 60, 0.8); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: left;">
+        <h4>Terms &amp; Conditions</h4>
+        <a href="#terms" style="color: #a9c4ff;">Review the terms governing your use of Dubify services.</a>
+      </div>
+      <div style="display: flex; gap: 2rem; justify-content: center;">
+        <div style="background: rgba(255,255,255,0.1); border-radius: 12px; padding: 1.5rem;">
+          <h4>Contact Us</h4>
+          <p><strong>Email Support:</strong><br><a href="mailto:support@dubify.com">support@dubify.com</a></p>
+          <p><strong>FAQs:</strong><br>Visit our comprehensive <a href="#faq">FAQ section</a> or <a href="#help">Help Center</a> for detailed guides.</p>
+        </div>
+        <div style="background: rgba(255,255,255,0.1); border-radius: 12px; padding: 1.5rem;">
+          <h2>Connect with Us</h2>
+          <a href="https://linkedin.com" style="background: #a067ff; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none;">LinkedIn</a>
+          <a href="https://twitter.com" style="background: #a067ff; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none;">Twitter</a>
+          <a href="https://instagram.com" style="background: #a067ff; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none;">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Small JS to ensure playback in edge cases (autoplay policies on some browsers)
+    (function(){
+      var v = document.getElementById('robotVideo');
+      // Try to play (some browsers require a user gesture to unmute; we keep it muted)
+      var p = v.play();
+      if (p !== undefined) {
+        p.catch(function(err){
+          // autoplay failed (rare with muted). We silently ignore, but you may add a play button here.
+          console.warn('Autoplay attempt rejected:', err);
+        });
+      }
+
+      // Keep video hidden if it can't load (optional)
+      v.addEventListener('error', function(e){
+        console.error('Video load error', e);
+      });
+
+      // Prevent right-click context menu on the video area (optional)
+      v.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    })();
+  </script>
+</body>
+</html>

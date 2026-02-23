@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: white;
+      background: linear-gradient(135deg, #1e0c66, #411987, #6826b0, #a24fcd);
+      background-size: 300% 300%;
+      animation: gradientBG 15s ease infinite;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .title {
+      font-size: 2.3rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin-bottom: 35px;
+      color: #dcdcdc;
+      line-height: 1.6;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      line-height: 1.5;
+    }
+
+    ul li i {
+      margin-right: 12px;
+      font-size: 1.2rem;
+      min-width: 20px;
+    }
+
+    /* Icon colors */
+    .icon-input { color: #7ed957; }
+    .icon-global { color: #2dc5f4; }
+    .icon-transcription { color: #5ce1e6; }
+    .icon-translation { color: #ff914d; }
+    .icon-dubbing { color: #a29bfe; }
+    .icon-download { color: #ff6f61; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Seamless Workflow, Powerful Features</h1>
+    <p class="subtitle">
+      Dubify is designed for content creators, YouTubers, podcasters, educators, and localization teams. 
+      Expand your reach with ease.
+    </p>
+    <div class="features">
+      <ul>
+        <li><i class="fas fa-video icon-input"></i><strong>Instant Input:</strong> Paste YouTube links or upload MP3s.</li>
+        <li><i class="fas fa-globe icon-global"></i><strong>Global Reach:</strong> Translate into a multitude of languages.</li>
+        <li><i class="fas fa-microphone icon-transcription"></i><strong>Accurate Transcription:</strong> AI-driven speech-to-text.</li>
+      </ul>
+      <ul>
+        <li><i class="fas fa-language icon-translation"></i><strong>Smart Translation:</strong> Context-aware accuracy for natural flow.</li>
+        <li><i class="fas fa-headphones icon-dubbing"></i><strong>Lifelike Dubbing:</strong> Advanced TTS for human-like voices.</li>
+        <li><i class="fas fa-download icon-download"></i><strong>Easy Download:</strong> Get your dubbed audio or video effortlessly.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #4b1f82 0%, #3929a1 100%);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      width: 90%;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4rem;
+    }
+
+    .text-section {
+      flex: 1;
+    }
+
+    .text-section h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .text-section p {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      max-width: 500px;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .image-section {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image-section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text-section h1 {
+        font-size: 2.2rem;
+      }
+
+      .text-section p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left text -->
+    <section class="text-section">
+      <h1>Our Vision: Breaking Language Barriers</h1>
+      <p>
+        At Dubify, we believe content should be universally accessible.
+        Our mission is to empower creators worldwide to share their voice,
+        transcending linguistic boundaries through innovative AI technology.
+      </p>
+    </section>
+
+    <!-- Right image: replace src with your PNG path -->
+    <section class="image-section">
+      <img src="./vision.png" alt="Illustration of people connected by lines">
+    </section>
+  </div>
+</body>
+</html>

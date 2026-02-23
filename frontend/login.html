@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubify</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif;}
+
+    body {
+      background: #ffd6e8; /* baby pink */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 400px;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #9170d0;
+    }
+
+    .input-group {
+      margin-bottom: 1rem;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: .5rem;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: .75rem;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .input-group input:focus {
+      border-color: #9170d0;
+    }
+
+    button {
+      width: 100%;
+      padding: .75rem;
+      background: #9170d0;
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e60073;
+    }
+
+    .toggle {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    .toggle span {
+      color: #ff4da6;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="authBox">
+    <!-- Default show Sign Up -->
+    <h2 id="formTitle">Sign Up</h2>
+    <div id="formContent">
+      <div class="input-group">
+        <label for="signupUser">Username</label>
+        <input type="text" id="signupUser" required>
+      </div>
+      <div class="input-group">
+        <label for="signupPass">Password</label>
+        <input type="password" id="signupPass" required>
+      </div>
+      <button onclick="handleSignup()">Sign Up</button>
+      <div class="toggle">Already have an account? <span onclick="showLogin()">Login</span></div>
+    </div>
+  </div>
+
+  <script>
+    let isSignedUp = localStorage.getItem("user") ? true : false;
+
+    function showLogin() {
+      document.getElementById("formTitle").innerText = "Login";
+      document.getElementById("formContent").innerHTML = `
+        <div class="input-group">
+          <label for="loginUser">Username</label>
+          <input type="text" id="loginUser" required>
+        </div>
+        <div class="input-group">
+          <label for="loginPass">Password</label>
+          <input type="password" id="loginPass" required>
+        </div>
+        <button onclick="handleLogin()">Login</button>
+        <div class="toggle">Don’t have an account? <span onclick="showSignup()">Sign Up</span></div>
+      `;
+    }
+
+    function showSignup() {
+      document.getElementById("formTitle").innerText = "Sign Up";
+      document.getElementById("formContent").innerHTML = `
+        <div class="input-group">
+          <label for="signupUser">Username</label>
+          <input type="text" id="signupUser" required>
+        </div>
+        <div class="input-group">
+          <label for="signupPass">Password</label>
+          <input type="password" id="signupPass" required>
+        </div>
+        <button onclick="handleSignup()">Sign Up</button>
+        <div class="toggle">Already have an account? <span onclick="showLogin()">Login</span></div>
+      `;
+    }
+
+    function handleSignup() {
+      let user = document.getElementById("signupUser").value;
+      let pass = document.getElementById("signupPass").value;
+
+      if (user && pass) {
+        localStorage.setItem("user", JSON.stringify({username: user, password: pass}));
+        alert("Signup successful! Now you can log in.");
+        showLogin();
+      } else {
+        alert("Please fill all fields.");
+      }
+    }
+
+    function handleLogin() {
+      let storedUser = JSON.parse(localStorage.getItem("user"));
+      let user = document.getElementById("loginUser").value;
+      let pass = document.getElementById("loginPass").value;
+
+      if (!storedUser) {
+        alert("You must sign up first!");
+        showSignup();
+        return;
+      }
+
+      if (user === storedUser.username && pass === storedUser.password) {
+        alert("Login successful! 🎉 Welcome " + user);
+        document.getElementById("authBox").innerHTML = `<h2>Welcome, ${user}!</h2>`;
+      } else {
+        alert("Invalid username or password!");
+      }
+    }
+
+    // Force user to sign up first if no account
+    if (isSignedUp) {
+      showLogin();
+    } else {
+      showSignup();
+    }
+  </script>
+</body>
+</html>
