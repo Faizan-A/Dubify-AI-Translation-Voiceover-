@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <style>
-    /* Common Styles */
+    
     * {
       margin: 0;
       padding: 0;
@@ -103,7 +103,7 @@
       }
     }
 
-    /* Robot Video Styles */
+    
     .robot-wrap {
       position: relative;
       width: min(500px, 90vw);
@@ -344,24 +344,24 @@
   </section>
 
   <script>
-    // Small JS to ensure playback in edge cases (autoplay policies on some browsers)
+    
     (function(){
       var v = document.getElementById('robotVideo');
-      // Try to play (some browsers require a user gesture to unmute; we keep it muted)
+      
       var p = v.play();
       if (p !== undefined) {
         p.catch(function(err){
-          // autoplay failed (rare with muted). We silently ignore, but you may add a play button here.
+          
           console.warn('Autoplay attempt rejected:', err);
         });
       }
 
-      // Keep video hidden if it can't load (optional)
+      
       v.addEventListener('error', function(e){
         console.error('Video load error', e);
       });
 
-      // Prevent right-click context menu on the video area (optional)
+      
       v.addEventListener('contextmenu', function(e){ e.preventDefault(); });
     })();
   </script>
