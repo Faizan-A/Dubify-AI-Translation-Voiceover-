@@ -21,7 +21,7 @@ def upload_file():
     lang = request.form.get("lang", "hi")
     video_path = None
 
-    # Option 1: Upload file
+    
     if "video" in request.files and request.files["video"].filename != "":
         file = request.files["video"]
         filename = file.filename.strip()
@@ -30,7 +30,7 @@ def upload_file():
         video_path = os.path.join(UPLOAD_FOLDER, filename)
         file.save(video_path)
 
-    # Option 2: Paste video URL
+    
     elif "video_url" in request.form and request.form["video_url"].strip() != "":
         video_url = request.form.get("video_url").strip()
         video_name = "video_from_url.mp4"
